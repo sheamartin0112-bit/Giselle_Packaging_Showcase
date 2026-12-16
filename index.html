@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giselle Showcase - The Slipper Box</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js">
+    </script>
+    
+</head>
+
+<script src="3D Model/script.js" defer></script>
+
+<body>
+    <img id="LOGO" src="Graphics/Giselle x Elhanati (Logo).svg" alt="Combination Mark Logo">
+    <img id="Portal" src="Graphics/Elhanati Portal.svg" alt="Elhanati Portal Logo">
+    <img id="Curtains" src="Graphics/Curtains.png" alt="Curtains">
+
+    <main class="stage">
+        <model-viewer
+        id="viewer"
+        class="sceneview"
+        src="3D Model/SlipperRingBox(HiRend).glb"
+        camera-controls
+        camera-target="auto 4cm auto"
+        auto-rotate
+        poster="3D Model/poster.webp"
+        shadow-intensity="1"
+        shadow-softness="0.86"
+        camera-orbit="-28.33deg 77.52deg 30cm"
+        field-of-view="25deg"
+        exposure="0.6"
+        tone-mapping="ACES"
+        environment-image="3D Model/SkyEnv..hdr"
+        >
+
+        <button id="reset-camera" type="button">
+            <img src="Graphics/CenteringIcon.svg">
+        </button>
+
+    </model-viewer>
+
+    </main>
+
+</body>
+</html>
